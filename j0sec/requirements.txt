@@ -1,0 +1,8 @@
+
+# J0SEC - Python Dependencies
+
+pyfiglet>=1.0.2
+
+python3 -m pip install -r requirements.txt
+
+# done
